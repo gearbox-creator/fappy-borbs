@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/audio/soundmanager.ts","./src/components/classarchivesplash.tsx","./src/data/scenes.ts","./src/engine/gamecanvas.tsx","./src/engine/assetloader.ts","./src/hooks/usewakelock.ts","./src/utils/storage.ts"],"version":"5.9.3"}
